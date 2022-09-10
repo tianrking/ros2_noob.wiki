@@ -23,3 +23,10 @@ sudo docker run -it --rm -v /dev:/dev --privileged --net=host microros/micro-ros
 [1662815826.378724] info     | ProxyClient.cpp    | create_datareader        | datareader created     | client_key: 0x7CDA0302, datareader_id: 0x001(6), subscriber_id: 0x001(4)
 
 ```
+
+/parameter_events
+/pico_publisher_base
+/pico_publisher_diy
+/rosout
+/subscriber_base
+/subscriber_diy
